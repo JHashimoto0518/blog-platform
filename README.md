@@ -1,2 +1,19 @@
 # blog-platform
-Self-hosted platform for my tech blog, powered by EmDash and AWS.
+
+技術ブログ「Architect's Log」を AWS でセルフホストするためのシステム一式を管理するリポジトリです。はてなブログからの移行を目的としています。
+
+## リポジトリ構成
+
+```
+.
+├── app/      # EmDash の設定・テーマ・カスタマイズ
+├── infra/    # AWS インフラの IaC コード
+├── docs/     # 設計・運用ドキュメント
+└── README.md
+```
+
+## 関連リポジトリ
+
+| リポジトリ                                                   | 役割                                             |
+| ------------------------------------------------------------ | ------------------------------------------------ |
+| [hatena-blog](https://github.com/JHashimoto0518/hatena-blog) | はてなブログの記事を管理するリポジトリ（移行元） |
